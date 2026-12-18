@@ -4,7 +4,7 @@
     if (window.epwatchlite_ready) return;
     window.epwatchlite_ready = true;
 
-    var META = { name: 'EpWatch Lite', version: '0.1.0', author: 'nrsua' };
+    var META = { name: 'EpWatch Lite', version: '0.1.5', author: 'nrsua' };
 
     var KEY_SUBS = 'epwlite_subs';
     var KEY_DESC = 'epwlite_plugins';
@@ -98,7 +98,43 @@
         epwlite_settings_history:     { uk: 'Історія сповіщень', en: 'Notification history', ru: 'История уведомлений' },
         epwlite_settings_history_desc:{ uk: 'Усі сповіщення EpW Lite (вкладка «EpW Lite» у дзвіночку Lampa)', en: 'All EpW Lite notifications (the "EpW Lite" tab in the Lampa bell)', ru: 'Все уведомления EpW Lite (вкладка «EpW Lite» в колокольчике Lampa)' },
         epwlite_history_empty:        { uk: 'Сповіщень від EpW Lite поки немає', en: 'No EpW Lite notifications yet', ru: 'Уведомлений от EpW Lite пока нет' },
-        epwlite_err_unknown:          { uk: 'Помилка', en: 'Error', ru: 'Ошибка' }
+        epwlite_err_unknown:          { uk: 'Помилка', en: 'Error', ru: 'Ошибка' },
+
+        epwlite_search_title:         { uk: 'Назва для пошуку', en: 'Search title', ru: 'Название для поиска' },
+        epwlite_search_auto_sub:      { uk: 'Автоматично. Якщо джерело не знаходить - оберіть іншу (часто допомагає англійська)', en: 'Automatic. If a source can’t find it - pick another one (English often helps)', ru: 'Автоматически. Если источник не находит - выберите другое (часто помогает английское)' },
+        epwlite_search_custom_sub:    { uk: 'Задано вручну - джерела шукають саме за нею', en: 'Set manually - sources search by it', ru: 'Задано вручную - источники ищут именно по нему' },
+        epwlite_search_input:         { uk: '✏️ Вказати назву', en: '✏️ Enter a title', ru: '✏️ Указать название' },
+        epwlite_search_reset:         { uk: '↩️ Автоматично', en: '↩️ Automatic', ru: '↩️ Автоматически' },
+        epwlite_search_earlier:       { uk: 'Раніше вказані', en: 'Used before', ru: 'Ранее указанные' },
+        epwlite_search_names:         { uk: 'Назви', en: 'Titles', ru: 'Названия' },
+        epwlite_search_src_local:     { uk: 'TMDB', en: 'TMDB', ru: 'TMDB' },
+        epwlite_search_src_card:      { uk: 'Картка', en: 'Card', ru: 'Карточка' },
+        epwlite_search_src_original:  { uk: 'Оригінальна', en: 'Original', ru: 'Оригинальное' },
+        epwlite_search_src_alt:       { uk: 'Альтернативна', en: 'Alternative', ru: 'Альтернативное' },
+        epwlite_search_src_online:    { uk: 'Уточнення з онлайн-плагіна', en: 'Clarified in the online plugin', ru: 'Уточнение из онлайн-плагина' },
+        epwlite_search_src_lampa:     { uk: 'Уточнення з Lampa', en: 'Clarified in Lampa', ru: 'Уточнение из Lampa' },
+        epwlite_season_production:    { uk: 'у виробництві', en: 'in production', ru: 'в производстве' },
+        epwlite_season_tba:           { uk: 'дата невідома', en: 'date unknown', ru: 'дата неизвестна' },
+        epwlite_on_src:               { uk: 'є у джерела', en: 'on the source', ru: 'есть у источника' },
+        epwlite_not_on_src:           { uk: 'ще немає у джерела', en: 'not on the source yet', ru: 'ещё нет у источника' },
+        epwlite_src_not_found:        { uk: '⚠️ Джерело не знайшло серіал', en: '⚠️ The source didn’t find the show', ru: '⚠️ Источник не нашёл сериал' },
+        epwlite_src_not_found_sub:    { uk: 'Змініть назву для пошуку або оберіть сезон і чекайте, поки з’явиться', en: 'Change the search title, or pick a season and wait for it to appear', ru: 'Измените название для поиска или выберите сезон и ждите, пока появится' },
+        epwlite_voice_first:          { uk: '🆕 Перше нове озвучення', en: '🆕 First new voice-over', ru: '🆕 Первая новая озвучка' },
+        epwlite_voice_first_sub:      { uk: 'Сповістимо, щойно з’явиться будь-яке озвучення сезону', en: 'We’ll notify you as soon as any voice-over of the season appears', ru: 'Сообщим, как только появится любая озвучка сезона' },
+        epwlite_voice_first_sub_new:  { uk: 'Сповістимо про озвучення, якого зараз ще немає у джерела', en: 'We’ll notify you about a voice-over that isn’t on the source yet', ru: 'Сообщим об озвучке, которой сейчас ещё нет у источника' },
+        epwlite_voices_in_season:     { uk: 'Озвучення сезону', en: 'Voice-overs of the season', ru: 'Озвучки сезона' },
+        epwlite_season_absent:        { uk: 'Сезону ще немає - чекати конкретне озвучення:', en: 'The season isn’t there yet - wait for a specific voice-over:', ru: 'Сезона ещё нет - ждать конкретную озвучку:' },
+        epwlite_subscribed_wait:      { uk: '🔔 Чекаємо перше озвучення', en: '🔔 Waiting for the first voice-over', ru: '🔔 Ждём первую озвучку' },
+        epwlite_voice_first_short:    { uk: 'перше озвучення', en: 'first voice-over', ru: 'первая озвучка' },
+        epwlite_notify_voice:         { uk: 'З’явилося озвучення', en: 'A voice-over is out', ru: 'Появилась озвучка' },
+        epwlite_voice_followed:       { uk: 'Стежимо за «{0}». Змінити - у меню EpW Lite на картці', en: 'Following «{0}». Change it in the EpW Lite menu on the card', ru: 'Следим за «{0}». Изменить - в меню EpW Lite на карточке' },
+        epwlite_voice_pick:           { uk: '🎙 Обрати озвучення', en: '🎙 Pick a voice-over', ru: '🎙 Выбрать озвучку' },
+        epwlite_voice_wait_other:     { uk: '⏳ Чекати інше озвучення', en: '⏳ Wait for another voice-over', ru: '⏳ Ждать другую озвучку' },
+        epwlite_voice_set:            { uk: 'Стежимо: {0}', en: 'Following: {0}', ru: 'Следим: {0}' },
+        epwlite_voice_waiting:        { uk: 'Чекаємо інше озвучення', en: 'Waiting for another voice-over', ru: 'Ждём другую озвучку' },
+        epwlite_card_next:            { uk: 'наст.', en: 'next', ru: 'след.' },
+        epwlite_card_online:          { uk: 'орієнтовно', en: 'approx.', ru: 'ориентировочно' },
+        epwlite_card_any:             { uk: 'будь-яке', en: 'any', ru: 'любой' }
     };
 
     function resolveLang() {
@@ -156,6 +192,13 @@
     function dateStr(ms) { return new Date(ms).toISOString().slice(0, 10); }
 
     function today() { return dateStr(Date.now()); }
+
+    function shortDate(iso) {
+        var p = ('' + (iso || '')).split('-');
+        if (p.length < 3) return iso || '';
+        var s = p[2].slice(0, 2) + '.' + p[1];
+        return +p[0] === new Date().getFullYear() ? s : s + '.' + p[0];
+    }
 
     function spread(win) { return Math.floor(Math.random() * Math.max(1000, win / 2)); }
 
@@ -349,6 +392,9 @@
                 year: parseInt(('' + (jo.first_air_date || '')).slice(0, 4), 10) || 0,
                 last_air_date: jo.last_air_date || '',
                 next_air_date: (jo.next_episode_to_air && jo.next_episode_to_air.air_date) || '',
+                in_production: !!jo.in_production,
+                last_aired_season: (jo.last_episode_to_air && jo.last_episode_to_air.season_number) || 0,
+                last_aired_episode: (jo.last_episode_to_air && jo.last_episode_to_air.episode_number) || 0,
                 seasons: [],
                 latest_aired_season: 0,
                 current_season_total: 0,
@@ -360,14 +406,14 @@
                 if (num <= 0) return;
                 var cnt = s.episode_count || 0, ad = s.air_date || '';
                 show.seasons.push({ season_number: num, name: s.name || '', episode_count: cnt, air_date: ad });
-                if (cnt > 0 && ad && ad <= t && num > latest) { latest = num; total = cnt; }
+                if (cnt > 0 && num > latest && ((ad && ad <= t) || num <= show.last_aired_season)) { latest = num; total = cnt; }
             });
             show.seasons.sort(function (a, b) { return a.season_number - b.season_number; });
             show.latest_aired_season = latest > 0 ? latest : show.number_of_seasons;
             show.current_season_total = total;
             if (show.latest_aired_season <= 0) return memoSet(k, show, 3 * HOUR);
             return getSeason(id, show.latest_aired_season).then(function (eps) {
-                show.current_season_aired = eps.filter(function (e) { return e.air_date && e.air_date <= t; }).length;
+                show.current_season_aired = eps.filter(function (e) { return isAired(show, show.latest_aired_season, e.episode, e.air_date, t); }).length;
                 if (show.current_season_total <= 0) show.current_season_total = eps.length;
                 return memoSet(k, show, 3 * HOUR);
             });
@@ -377,8 +423,16 @@
     function getMovie(id) {
         var k = 'movie:' + id + ':' + tmdbLocale(), hit = memoGet(k);
         if (hit) return Promise.resolve(hit);
-        return tmdbJson('movie/' + id + '?append_to_response=external_ids').then(function (jo) {
+        return tmdbJson('movie/' + id + '?append_to_response=external_ids,release_dates').then(function (jo) {
             if (!jo || !jo.id) return null;
+            var digital = '';
+            ((jo.release_dates && jo.release_dates.results) || []).forEach(function (c) {
+                ((c && c.release_dates) || []).forEach(function (r) {
+                    if (!r || r.type !== 4) return;
+                    var d = ('' + (r.release_date || '')).slice(0, 10);
+                    if (/^\d{4}-\d{2}-\d{2}$/.test(d) && (!digital || d < digital)) digital = d;
+                });
+            });
             return memoSet(k, {
                 id: id,
                 media: 'movie',
@@ -388,19 +442,63 @@
                 poster_path: jo.poster_path || '',
                 imdb_id: jo.imdb_id || (jo.external_ids && jo.external_ids.imdb_id) || '',
                 year: parseInt(('' + (jo.release_date || '')).slice(0, 4), 10) || 0,
+                release_date: ('' + (jo.release_date || '')).slice(0, 10),
+                digital_release: digital,
                 status: jo.status || ''
             }, 6 * HOUR);
         });
     }
 
-    function spOf(meta) {
+    function isAired(show, season, episode, airDate, t) {
+        if (airDate) return airDate <= t;
+        if (!show || !show.last_aired_season) return false;
+        return season < show.last_aired_season || (season === show.last_aired_season && episode <= show.last_aired_episode);
+    }
+
+    function getTitleLang(id, movie, locale) {
+        var k = 'title:' + (movie ? 'movie' : 'tv') + ':' + id + ':' + locale, hit = memoGet(k);
+        if (hit !== undefined) return Promise.resolve(hit);
+        var url = appendQs((movie ? 'movie/' : 'tv/') + id, 'api_key=' + tmdbKey() + '&language=' + locale);
+        try { url = Lampa.TMDB.api(url); } catch (e) { url = 'https://api.themoviedb.org/3/' + url; }
+        return http(url, 15000).then(function (r) {
+            var jo = r.ok ? parseJson(r.text) : null;
+            if (!jo) return '';
+            return memoSet(k, trim(movie ? jo.title : jo.name), DAY);
+        });
+    }
+
+    function sameTitle(a, b) { return lc(a) === lc(b); }
+
+    function nativeOrig(meta) { return /^(uk|ru|en)$/.test(lc(meta && meta.original_language)); }
+
+    function autoTitle(meta, cardTitle, movie) {
+        var localized = trim(meta.name), original = trim(meta.original_name);
+        if (localized && (!sameTitle(localized, original) || nativeOrig(meta))) return Promise.resolve(localized);
+        var card = trim(cardTitle);
+        if (!movie && card && !sameTitle(card, original)) return Promise.resolve(card);
+        return getTitleLang(meta.id, movie, 'en-US').then(function (en) {
+            if (en && !sameTitle(en, original)) return en;
+            return movie ? (en || original || localized) : (localized || card);
+        }, function () { return localized || card; });
+    }
+
+    function displayTitle(meta) {
+        var localized = trim(meta.name), original = trim(meta.original_name);
+        if (localized && (!sameTitle(localized, original) || lc(meta.original_language) === resolveLang())) return Promise.resolve(localized);
+        return getTitleLang(meta.id, meta.media === 'movie', 'en-US').then(function (en) {
+            return en || original || localized;
+        }, function () { return localized || original; });
+    }
+
+    function spOf(meta, title, clarification) {
         return {
             tmdb_id: meta.id,
-            title: meta.name || '',
+            title: trim(title) || meta.name || '',
             original_title: meta.original_name || '',
             original_language: meta.original_language || '',
             imdb_id: meta.imdb_id || '',
-            year: meta.year || 0
+            year: meta.year || 0,
+            clarification: !!clarification
         };
     }
 
@@ -565,7 +663,7 @@
         if (sp.original_language) q.push('original_language=' + encodeURIComponent(sp.original_language));
         if (sp.imdb_id) q.push('imdb_id=' + encodeURIComponent(sp.imdb_id));
         if (sp.year) q.push('year=' + sp.year);
-        if (balanser && CLARIFY.indexOf(lc(balanser)) >= 0 && /^(ru|ja|ko|zh|cn)$/.test(lc(sp.original_language)))
+        if (sp.clarification || (balanser && CLARIFY.indexOf(lc(balanser)) >= 0 && /^(ru|ja|ko|zh|cn)$/.test(lc(sp.original_language))))
             q.push('clarification=1');
         return q.join('&');
     }
@@ -662,13 +760,15 @@
         return { found: true, token: m ? m[1] : '', active: !!vi.active };
     }
 
-    function collectMaxEpisode(jo, voice) {
+    function collectMaxEpisode(jo, voice, season) {
         voice = lc(voice);
         var max = 0;
         (Array.isArray(jo.data) ? jo.data : []).forEach(function (d) {
             if (!d) return;
             var ep = parseInt(d.e != null ? d.e : d.episode, 10) || 0;
             if (ep <= 0) return;
+            var ds = parseInt(d.s != null ? d.s : d.season, 10) || 0;
+            if (season > 0 && ds > 0 && ds !== season) return;
             if (voice) {
                 var details = lc(d.details || d.voice_name || '');
                 if (!details || details.indexOf(voice) < 0) return;
@@ -726,12 +826,12 @@
     }
 
     function lpFetchShow(d, entry, sp, s, t) {
-        var sel = 's=' + (s >= 0 ? s : -1) + (t >= 0 ? '&t=' + t : '');
+        var sel = [s >= 0 ? 's=' + s : '', t >= 0 ? 't=' + t : ''].filter(Boolean).join('&');
         if (entry.link) {
             var pinned = appendQs(entry.link, sel);
             return lpFetch(d, pinned).then(function (r) { return { jo: r.jo, url: pinned, rch: r.rch }; });
         }
-        var url = appendQs(entry.url, showQs(sp, entry.balanser, 1) + '&rjson=true&' + sel);
+        var url = appendQs(entry.url, showQs(sp, entry.balanser, 1) + '&rjson=true' + (sel ? '&' + sel : ''));
         return lpFetch(d, url).then(function (r) {
             if (r.jo && r.jo.type === 'similar') {
                 var best = pickSimilar(r.jo.data, sp);
@@ -745,12 +845,12 @@
         });
     }
 
-    function lpVoiceMax(d, jo, baseUrl, voice, current) {
+    function lpVoiceMax(d, jo, baseUrl, voice, current, season) {
         var vi = findVoice(jo, voice);
         if (!vi.found) return Promise.resolve(current);
-        if (vi.active || !vi.token) return Promise.resolve(Math.max(current, collectMaxEpisode(jo, null)));
+        if (vi.active || !vi.token) return Promise.resolve(Math.max(current, collectMaxEpisode(jo, null, season)));
         return lpFetch(d, appendQs(baseUrl, 't=' + vi.token)).then(function (r) {
-            return r.jo ? Math.max(current, collectMaxEpisode(r.jo, null)) : current;
+            return r.jo ? Math.max(current, collectMaxEpisode(r.jo, null, season)) : current;
         });
     }
 
@@ -759,25 +859,25 @@
         return lpFetchShow(d, entry, sp, season, -1).then(function (f) {
             if (!f.jo) return;
             collectVoices(f.jo, voices);
-            maxEp = collectMaxEpisode(f.jo, voice);
+            maxEp = collectMaxEpisode(f.jo, voice, season);
             if (!voice) return;
-            return lpVoiceMax(d, f.jo, f.url, voice, maxEp).then(function (m) { maxEp = m; });
+            return lpVoiceMax(d, f.jo, f.url, voice, maxEp, season).then(function (m) { maxEp = m; });
         }).then(function () {
             if (voices.length || maxEp) return;
             return lpFetchShow(d, entry, sp, -1, -1).then(function (disc) {
                 if (!disc.jo) return;
                 collectVoices(disc.jo, voices);
                 var tree = seasonTree(disc.jo), keys = Object.keys(tree).map(Number);
-                if (!keys.length) { maxEp = collectMaxEpisode(disc.jo, voice); return; }
+                if (!keys.length) { maxEp = collectMaxEpisode(disc.jo, voice, season); return; }
                 var pick = tree[season] ? season : Math.max.apply(null, keys);
                 var followUrl = absUrl(tree[pick], entry.url);
                 return lpFetch(d, followUrl).then(function (sec) {
                     if (!sec.jo) return;
                     collectVoices(sec.jo, voices);
                     if (!(pick === season || season < 0)) return;
-                    maxEp = collectMaxEpisode(sec.jo, voice);
+                    maxEp = collectMaxEpisode(sec.jo, voice, season);
                     if (!voice) return;
-                    return lpVoiceMax(d, sec.jo, followUrl, voice, maxEp).then(function (m) { maxEp = m; });
+                    return lpVoiceMax(d, sec.jo, followUrl, voice, maxEp, season).then(function (m) { maxEp = m; });
                 });
             });
         }).then(function () { return { maxEpisode: maxEp, voices: voices }; });
@@ -788,7 +888,7 @@
     }
 
     function lpSearch(d, entry, sp, movie) {
-        var url = appendQs(entry.url, showQs(sp, entry.balanser, movie ? 0 : 1) + (movie ? '&rjson=true' : '&rjson=true&s=-1'));
+        var url = appendQs(entry.url, showQs(sp, entry.balanser, movie ? 0 : 1) + '&rjson=true' + (sp.clarification ? '&similar=true' : ''));
         return lpFetch(d, url).then(function (r) {
             var res = { candidates: [], seasons: [], rch: r.rch };
             if (!r.jo) return res;
@@ -1003,7 +1103,7 @@
             var t = today();
             eps.forEach(function (e) { e.season = season; });
             var es = { source: 'tmdb', effectiveSeason: season, all: eps, lastAir: '' };
-            es.aired = eps.filter(function (e) { return e.air_date && e.air_date <= t; });
+            es.aired = eps.filter(function (e) { return isAired(show, season, e.episode, e.air_date, t); });
             es.aired.forEach(function (e) { if (e.air_date > es.lastAir) es.lastAir = e.air_date; });
             if (season === latest) {
                 es.seasonTotal = show.current_season_total;
@@ -1059,16 +1159,50 @@
         return show.latest_aired_season > 0 ? show.latest_aired_season : show.number_of_seasons;
     }
 
-    function computeNextCheck(now, show) {
-        var ended = /^(ended|canceled|cancelled)$/i.test(show.status || '');
-        var complete = show.current_season_total > 0 && show.current_season_aired >= show.current_season_total;
-        if (ended && complete && !show.next_air_date) return now + 30 * DAY;
-        if (show.next_air_date && show.next_air_date > dateStr(now + DAY)) {
-            var na = Date.parse(show.next_air_date + 'T00:00:00Z');
-            if (!isNaN(na)) return na - 2 * HOUR;
+    function nextDateOf(now, show, es, sub) {
+        var t = dateStr(now), best = '';
+        (es.all || []).forEach(function (e) {
+            if (e.air_date && e.air_date > t && (!best || e.air_date < best)) best = e.air_date;
+        });
+        if (best) return best;
+        if (!es.aired.length) {
+            if (es.source !== 'tmdb') return show.next_air_date || '';
+            var si = first(show.seasons, function (s) { return s.season_number === es.effectiveSeason; });
+            return si && si.air_date && si.air_date > t ? si.air_date : '';
         }
-        if (complete && !show.next_air_date) return now + 3 * DAY;
+        var complete = es.seasonTotal > 0 && es.seasonAired >= es.seasonTotal;
+        if (!(sub.target_season > 0) || !complete)
+            return show.next_air_date && show.next_air_date >= t ? show.next_air_date : '';
+        return '';
+    }
+
+    function computeNextCheck(now, show, es, nextDate) {
+        var ended = /^(ended|canceled|cancelled)$/i.test(show.status || '');
+        var started = es.aired.length > 0;
+        var complete = es.seasonTotal > 0 && es.seasonAired >= es.seasonTotal;
+        var na = nextDate ? Date.parse(nextDate + 'T00:00:00Z') : NaN;
+        var farAhead = !isNaN(na) && nextDate > dateStr(now + DAY);
+        var capped = function () { return Math.min(na - 2 * HOUR, now + 7 * DAY); };
+        if (!started) {
+            if (farAhead) return capped();
+            if (!isNaN(na)) return now + CFG.interval;
+            return (show.in_production || !ended) ? now + DAY : now + 7 * DAY;
+        }
+        if (ended && complete && isNaN(na)) return now + 30 * DAY;
+        if (farAhead) return capped();
+        if (complete && isNaN(na)) return now + 3 * DAY;
         return now + CFG.interval;
+    }
+
+    function isOriginalTrack(name) { return /^\s*(оригінал|оригинал|original)(\s|$)|субтитр|subtitle/i.test(name || ''); }
+
+    function movieOnline(movie, now) {
+        var t = dateStr(now);
+        if (!movie) return true;
+        if (movie.digital_release) return movie.digital_release <= t;
+        var rd = movie.release_date ? Date.parse(movie.release_date + 'T00:00:00Z') : NaN;
+        if (!isNaN(rd)) return dateStr(rd + 5 * DAY) <= t;
+        return lc(movie.status) === 'released';
     }
 
     function voiceLagPoll(now, es, poll) {
@@ -1100,6 +1234,25 @@
         });
     }
 
+    function waitProbe(src, sp, season, s) {
+        var seen = {};
+        (s.seen || []).forEach(function (v) { seen[lc(v)] = 1; });
+        return srcProbe(src.d, src.entry, sp, season, '').then(function (pr) {
+            if (pr.error || pr.maxEpisode <= 0) return [];
+            var names = pr.voices.map(function (v) { return trim(v.name); })
+                .filter(function (n) { return n && !seen[lc(n)] && !isOriginalTrack(n); }).slice(0, 8);
+            var fresh = [];
+            return seq(names, function (n) {
+                return srcProbe(src.d, src.entry, sp, season, n).then(function (p) {
+                    if (!p.error && p.maxEpisode > 0) fresh.push({ voice: n, episodes: p.maxEpisode });
+                    return delay(CFG.req_gap);
+                });
+            }).then(function () {
+                return fresh.sort(function (a, b) { return b.episodes - a.episodes; });
+            });
+        });
+    }
+
     function checkTv(sub) {
         return getShow(sub.tmdb_id).then(function (show) {
             if (!show) return { defer: CFG.defer_tmdb };
@@ -1108,16 +1261,18 @@
 
             var now = Date.now(), s = clone(sub), sp = s.sp || spOf(show);
             var voiceMode = !!trim(s.voice);
+            var waitMode = !voiceMode && !!s.voice_wait && !!s.balanser;
+            var useSrc = voiceMode || waitMode;
             var res = { sub: s, notify: [], fail: '', title: show.name || s.title };
             var src = null, es = null;
 
-            return (voiceMode ? resolveSource(s, sp, 1) : Promise.resolve(null)).then(function (r) {
+            return (useSrc ? resolveSource(s, sp, 1) : Promise.resolve(null)).then(function (r) {
                 src = r;
                 if (src && src.fail) res.fail = src.fail;
                 return buildStructure(s, show, latest);
             }).then(function (built) {
                 es = built;
-                var canProbe = voiceMode && src && src.entry;
+                var canProbe = useSrc && src && src.entry;
                 var stale = s.structure === 'absolute' && now - (s.resolved_at || 0) > DAY;
                 if (!canProbe || (es.effectiveSeason === s.last_season && !stale)) return;
                 return resolveStructure(src.d, src.entry, sp, show).then(function (newSrc) {
@@ -1134,9 +1289,22 @@
                 }
                 es.aired.slice().sort(function (a, b) { return a.episode - b.episode; }).forEach(function (ep) {
                     if (ep.episode <= s.last_episode) return;
-                    if (!voiceMode) res.notify.push(clone(ep));
+                    if (!useSrc) res.notify.push(clone(ep));
                     s.last_episode = ep.episode;
                 });
+                if (waitMode && src && src.entry) {
+                    return waitProbe(src, sp, es.effectiveSeason, s).then(function (fresh) {
+                        if (!fresh.length) return;
+                        var seen = (s.seen || []).slice();
+                        fresh.forEach(function (f) { if (seen.indexOf(f.voice) < 0) seen.push(f.voice); });
+                        s.seen = seen;
+                        s.voice_offer = fresh;
+                        s.voice = fresh[0].voice;
+                        s.voice_wait = 0;
+                        s.last_voice_episode = fresh[0].episodes;
+                        res.voiceOffer = { season: es.effectiveSeason, list: fresh };
+                    });
+                }
                 if (!voiceMode || !src || !src.entry) return;
                 return srcProbe(src.d, src.entry, sp, es.effectiveSeason, s.voice).then(function (pr) {
                     if (pr.error) return;
@@ -1160,12 +1328,14 @@
                 s.season_total = es.seasonTotal;
                 s.season_aired = es.seasonAired;
                 s.show_status = show.status;
-                s.next_air_date = show.next_air_date;
+                s.next_air_date = nextDateOf(now, show, es, s);
                 s.last_check = now;
-                if (voiceMode && (s.last_voice_episode || 0) < (s.last_episode || 0))
+                var hasVoice = !!trim(s.voice), stillWait = !hasVoice && !!s.voice_wait;
+                var behind = (hasVoice && (s.last_voice_episode || 0) < (s.last_episode || 0)) || (stillWait && es.aired.length > 0);
+                if (behind)
                     s.next_check = now + voiceLagPoll(now, es, CFG.interval) + spread(CFG.interval);
                 else
-                    s.next_check = computeNextCheck(now, show) + spread(CFG.interval);
+                    s.next_check = computeNextCheck(now, show, es, s.next_air_date) + spread(CFG.interval);
                 return res;
             });
         });
@@ -1175,10 +1345,14 @@
         return getMovie(sub.tmdb_id).then(function (movie) {
             if (!movie) return { defer: CFG.defer_tmdb };
             var now = Date.now(), s = clone(sub), sp = s.sp || spOf(movie);
-            var res = { sub: s, movieItems: [], fail: '', title: movie.name || s.title };
-            s.title = movie.name || s.title;
+            var res = { sub: s, movieItems: [], fail: '', title: s.title };
             if (movie.poster_path) s.poster_path = movie.poster_path;
-            return resolveSource(s, sp, 0).then(function (src) {
+            s.next_air_date = movie.digital_release && movie.digital_release > dateStr(now) ? movie.digital_release : '';
+            var poll = movieOnline(movie, now) ? Math.max(2 * HOUR, CFG.interval) : DAY;
+            return displayTitle(movie).then(function (title) {
+                if (title) s.title = res.title = title;
+                return resolveSource(s, sp, 0);
+            }).then(function (src) {
                 s.last_check = now;
                 if (src.fail) {
                     res.fail = src.fail;
@@ -1203,7 +1377,7 @@
                     });
                 }).then(function () {
                     s.seen = seen;
-                    s.next_check = now + CFG.interval + spread(CFG.interval);
+                    s.next_check = now + poll + spread(Math.min(poll, 2 * HOUR));
                     return res;
                 });
             });
@@ -1245,6 +1419,7 @@
         saveSubs(list);
 
         var n = 0;
+        if (res.voiceOffer) { noticeVoice(s, res.title, res.voiceOffer); n++; }
         if (res.notify && res.notify.length) { noticeEpisodes(s, res.title, res.notify); n += res.notify.length; }
         if (res.movieItems && res.movieItems.length) { noticeMovie(s, res.title, res.movieItems); n++; }
         return { notified: n };
@@ -1368,6 +1543,17 @@
         el.labels = items.slice(0, 8).map(function (i) { return '🌐 ' + esc(i.bname) + (i.voice ? ' · 🎙 ' + esc(i.voice) : ''); });
         pushNotice(el);
         popup(esc(title || sub.title), '🎬 ' + esc(L('epwlite_notify_movie')));
+    }
+
+    function noticeVoice(sub, title, offer) {
+        var list = offer.list || [];
+        var el = noticeBase(sub, title, 'voice|' + offer.season + '|' + list.map(function (o) { return o.voice; }).join(','), '');
+        el.text = '🎙 ' + esc(L('epwlite_notify_voice')) + ' · S' + pad2(offer.season) +
+            (list.length ? '<br>' + esc(L('epwlite_voice_followed', list[0].voice)) : '');
+        el.labels = list.slice(0, 8).map(function (o) { return '🎙 ' + esc(o.voice) + ' · E' + o.episodes; });
+        if (sub.bname) el.labels.push('🌐 ' + esc(sub.bname));
+        pushNotice(el);
+        popup(esc(title || sub.title), '🎙 ' + esc(L('epwlite_notify_voice')) + (list.length ? ': ' + esc(list[0].voice) : ''));
     }
 
     function goneReason(r) {
@@ -1503,13 +1689,164 @@
         } catch (e) {}
     }
 
+    function onlineClarification(card) {
+        try {
+            var orig = card.number_of_seasons || card.original_name ? card.original_name : card.original_title;
+            if (!orig) return '';
+            var all = storeGet('clarification_search', {}) || {};
+            return trim(all[Lampa.Utils.hash(orig)] || '');
+        } catch (e) { return ''; }
+    }
+
+    function lampaClarifys(card) {
+        var all = storeGet('user_clarifys', {}) || {};
+        var list = all[card.id];
+        return Array.isArray(list) ? list.slice().reverse() : [];
+    }
+
+    function rememberClarify(card, value) {
+        try {
+            var all = storeGet('user_clarifys', {}) || {};
+            if (!Array.isArray(all[card.id])) all[card.id] = [];
+            if (all[card.id].indexOf(value) < 0) {
+                all[card.id].push(value);
+                Lampa.Storage.set('user_clarifys', all);
+            }
+        } catch (e) {}
+    }
+
+    function applySearch(ctx) {
+        ctx.sp = spOf(ctx.meta, ctx.searchTitle || ctx.autoTitle, !!ctx.searchTitle);
+    }
+
     function ensureMeta(ctx) {
         if (ctx.meta) return Promise.resolve(ctx.meta);
         return (ctx.kind === 'tv' ? getShow(ctx.card.id) : getMovie(ctx.card.id)).then(function (m) {
             if (!m) throw new Error('tmdb');
             ctx.meta = m;
-            ctx.sp = spOf(m);
-            return m;
+            var own = first(subsOf(ctx.card.id, ctx.kind), function (s) { return !!trim(s.search_title); });
+            ctx.searchTitle = own ? trim(own.search_title) : onlineClarification(ctx.card);
+            return Promise.all([
+                autoTitle(m, ctx.card.name || ctx.card.title, ctx.kind === 'movie'),
+                ctx.kind === 'movie' ? displayTitle(m) : Promise.resolve(m.name)
+            ]).then(function (t) {
+                ctx.autoTitle = t[0];
+                ctx.displayTitle = t[1] || m.name;
+                applySearch(ctx);
+                return m;
+            });
+        });
+    }
+
+    function searchItem(ctx) {
+        return {
+            title: '🔤 ' + L('epwlite_search_title') + ': ' + esc(ctx.sp ? ctx.sp.title : ''),
+            subtitle: ctx.searchTitle ? L('epwlite_search_custom_sub') : L('epwlite_search_auto_sub'),
+            searchPick: true
+        };
+    }
+
+    function titlePicker(ctx, onDone) {
+        var card = ctx.card, meta = ctx.meta, current = ctx.searchTitle || '';
+        loading(true);
+        Promise.all(['en-US', 'uk-UA', 'ru-RU'].map(function (l) {
+            return getTitleLang(meta.id, ctx.kind === 'movie', l)['catch'](function () { return ''; });
+        })).then(function (names) {
+            loading(false);
+            var items = [], seen = {};
+            function add(title, subtitle) {
+                title = trim(title);
+                if (!title || seen[lc(title)]) return;
+                seen[lc(title)] = 1;
+                items.push({ title: esc(title), subtitle: subtitle || '', query: title, selected: title === current });
+            }
+            items.push({ title: L('epwlite_search_input'), input: true });
+            items.push({ title: L('epwlite_search_reset'), subtitle: esc(ctx.autoTitle || ''), reset: true, selected: !current });
+
+            var earlier = [], oc = onlineClarification(card);
+            if (oc) earlier.push([oc, L('epwlite_search_src_online')]);
+            lampaClarifys(card).forEach(function (t) { earlier.push([t, L('epwlite_search_src_lampa')]); });
+            if (current && !first(earlier, function (e) { return e[0] === current; })) earlier.unshift([current, '']);
+            if (earlier.length) {
+                items.push({ title: L('epwlite_search_earlier'), separator: true });
+                earlier.forEach(function (e) { add(e[0], e[1]); });
+            }
+
+            var opts = [];
+            if (!sameTitle(meta.name, meta.original_name)) opts.push([meta.name, L('epwlite_search_src_local')]);
+            opts.push([card.name || card.title, L('epwlite_search_src_card')]);
+            [['English', names[0]], ['Українська', names[1]], ['Русский', names[2]]].forEach(function (x) {
+                if (x[1] && !sameTitle(x[1], meta.original_name)) opts.push([x[1], x[0]]);
+            });
+            opts.push([meta.original_name, L('epwlite_search_src_original')]);
+            try {
+                var lang = lc(Lampa.Storage.field ? Lampa.Storage.field('language') : Lampa.Storage.get('language', ''));
+                var alt = card.alternative_titles && (card.alternative_titles.titles || card.alternative_titles.results);
+                (alt || []).forEach(function (a) {
+                    var cc = lc(a.iso_3166_1);
+                    if (cc === 'us' || cc === 'ua' || cc === lang) opts.push([a.title, L('epwlite_search_src_alt') + ' · ' + cc.toUpperCase()]);
+                });
+            } catch (e) {}
+            items.push({ title: L('epwlite_search_names'), separator: true });
+            opts.forEach(function (o) { add(o[0], o[1]); });
+
+            Lampa.Select.show({
+                title: L('epwlite_search_title'),
+                items: items,
+                onSelect: function (a) {
+                    if (a.input) {
+                        Lampa.Input.edit({ title: L('epwlite_search_title'), value: current || (ctx.sp && ctx.sp.title) || '', free: true, nosave: true, nomic: true }, function (value) {
+                            value = trim(value);
+                            if (value && value !== current) {
+                                rememberClarify(card, value);
+                                ctx.searchTitle = value;
+                                applySearch(ctx);
+                            }
+                            onDone();
+                        });
+                        return;
+                    }
+                    Lampa.Controller.toggle('content');
+                    ctx.searchTitle = a.reset ? '' : (a.query || '');
+                    applySearch(ctx);
+                    onDone();
+                },
+                onBack: function () { onDone(); }
+            });
+        });
+    }
+
+    function offerMenu(ctx, sub) {
+        var offers = Array.isArray(sub.voice_offer) ? sub.voice_offer : [];
+        var waiting = !trim(sub.voice) && !!sub.voice_wait;
+        var items = offers.map(function (o) {
+            var on = !waiting && trim(sub.voice) === o.voice;
+            return { title: (on ? '✅ ' : '🎙 ') + esc(o.voice) + ' · E' + o.episodes, offer: o };
+        });
+        items.push({ title: (waiting ? '✅ ' : '') + L('epwlite_voice_wait_other'), wait: true });
+        Lampa.Select.show({
+            title: L('epwlite_voice_pick') + ' · ' + esc(sub.bname || ''),
+            items: items,
+            onSelect: function (a) {
+                Lampa.Controller.toggle('content');
+                var list = loadSubs(), cur = first(list, function (x) { return x.id === sub.id; });
+                if (!cur) return;
+                if (a.wait) {
+                    cur.voice = '';
+                    cur.voice_wait = 1;
+                    cur.last_voice_episode = 0;
+                    noty(L('epwlite_voice_waiting'));
+                } else {
+                    cur.voice = a.offer.voice;
+                    cur.voice_wait = 0;
+                    cur.last_voice_episode = a.offer.episodes;
+                    noty(L('epwlite_voice_set', a.offer.voice));
+                }
+                cur.rev = (cur.rev || 0) + 1;
+                cur.next_check = Date.now() + CFG.interval;
+                saveSubs(list);
+            },
+            onBack: ctx.back
         });
     }
 
@@ -1532,14 +1869,21 @@
         var parts = [];
         if (s.media === 'movie') parts.push(s.bname || L('epwlite_any_source_word'));
         else if (trim(s.voice)) { parts.push(trim(s.voice)); if (s.bname) parts.push(s.bname); }
+        else if (s.voice_wait) { parts.push(L('epwlite_voice_first_short')); if (s.bname) parts.push(s.bname); }
         else parts.push('TMDB');
+        if (s.media !== 'movie' && s.target_season > 0) parts.push('S' + pad2(s.target_season));
         if (s.plugin_name) parts.push(s.plugin_name);
         return parts.join(' · ');
     }
 
     function rootMenu(ctx) {
         var items = [];
-        subsOf(ctx.card.id, ctx.kind).forEach(function (s) {
+        var subs = subsOf(ctx.card.id, ctx.kind);
+        subs.forEach(function (s) {
+            if (Array.isArray(s.voice_offer) && s.voice_offer.length)
+                items.push({ title: L('epwlite_voice_pick') + ': ' + esc(subLabel(s)), offerSub: s });
+        });
+        subs.forEach(function (s) {
             items.push({ title: L('epwlite_unsub_prefix') + esc(subLabel(s)), unsub: s.id });
         });
         if (items.length) items.push({ title: '', separator: true });
@@ -1548,6 +1892,7 @@
             items.push({ title: L('epwlite_no_plugins'), subtitle: esc(L('epwlite_no_plugins_sub', adapterNames())), noenter: true });
         } else {
             items.push({ title: L(ctx.kind === 'tv' ? 'epwlite_plugins_head' : 'epwlite_plugins_head_movie'), separator: true });
+            if (ctx.meta) items.push(searchItem(ctx));
             ctx.plugins.forEach(function (p) {
                 items.push({ title: '🧩 ' + esc(p.name), subtitle: esc(p.label), plugin: p });
             });
@@ -1557,12 +1902,14 @@
             items: items,
             onSelect: function (a) {
                 if (a.noenter) return;
+                if (a.searchPick) return titlePicker(ctx, function () { rootMenu(ctx); });
                 Lampa.Controller.toggle('content');
                 if (a.unsub) {
                     removeSub(a.unsub);
                     noty(L('epwlite_unsubscribed'));
                     return refreshBtn(ctx);
                 }
+                if (a.offerSub) return offerMenu(ctx, a.offerSub);
                 if (!ctx.meta) return noty(L('epwlite_err_tmdb'));
                 if (a.tmdb) { ctx.plugin = null; return pickSeason(ctx, { voice: '' }); }
                 if (a.plugin) sourcesMenu(ctx, a.plugin);
@@ -1667,21 +2014,87 @@
             }
             var e2 = withLink(entry, link);
             return (sr && sr.seasons ? Promise.resolve(sr.seasons) : srcSeasons(p, e2, ctx.sp)).then(function (seasons) {
-                return srcProbe(p, e2, ctx.sp, 1, '').then(function (pr) {
-                    loading(false);
-                    if (ctx.cancelled) return;
-                    var voices = pr.voices.filter(function (v) { return trim(v.name); });
-                    if (!voices.length) { noty(L(pr.error ? 'epwlite_err_network' : 'epwlite_no_voices')); return ctx.backSources(); }
-                    Lampa.Select.show({
-                        title: esc(entry.name) + (seasons.length ? ' · ' + L('epwlite_bal_seasons') + ' ' + seasons.join(', ') : ''),
-                        items: voices.map(function (v) { return { title: '🎙 ' + esc(trim(v.name)), voice: trim(v.name) }; }),
-                        onSelect: function (a) {
-                            Lampa.Controller.toggle('content');
-                            pickSeason(ctx, { voice: a.voice, entry: entry, link: link });
-                        },
-                        onBack: ctx.backSources
-                    });
-                });
+                loading(false);
+                if (ctx.cancelled) return;
+                pickSourceSeason(ctx, { entry: entry, link: link, seasons: seasons || [] });
+            });
+        })['catch'](function () {
+            loading(false);
+            noty(L('epwlite_err_network'));
+        });
+    }
+
+    function seasonSubtitle(show, s) {
+        var t = today();
+        var airedByTmdb = show.last_aired_season > 0 && s.season_number <= show.last_aired_season;
+        var st;
+        if (s.air_date || airedByTmdb)
+            st = s.air_date && s.air_date > t && !airedByTmdb ? 'epwlite_season_upcoming'
+                : (s.season_number === show.latest_aired_season && show.current_season_aired < show.current_season_total ? 'epwlite_season_airing' : 'epwlite_season_aired');
+        else st = show.in_production ? 'epwlite_season_production' : 'epwlite_season_tba';
+        var noDate = st === 'epwlite_season_production' || st === 'epwlite_season_tba';
+        var parts = [];
+        if (!noDate || s.episode_count > 1) parts.push(s.episode_count + ' ' + L('epwlite_season_eps'));
+        parts.push(L(st));
+        if (st === 'epwlite_season_production') parts.push(L('epwlite_season_tba'));
+        if (s.air_date) parts.push(s.air_date);
+        return parts.join(' · ');
+    }
+
+    function seasonsSupported(p) {
+        var a = p && adapterOf(p.adapter);
+        return !!a && typeof a.seasons === 'function';
+    }
+
+    function pickSourceSeason(ctx, choice) {
+        var show = ctx.meta, known = seasonsSupported(ctx.plugin);
+        var items = [];
+        if (known && !choice.seasons.length)
+            items.push({ title: L('epwlite_src_not_found'), subtitle: L('epwlite_src_not_found_sub'), searchPick: true });
+        items.push({ title: L('epwlite_season_auto'), subtitle: L('epwlite_season_auto_sub'), target: 0 });
+        show.seasons.forEach(function (s) {
+            var mark = known ? ' · 🌐 ' + L(choice.seasons.indexOf(s.season_number) >= 0 ? 'epwlite_on_src' : 'epwlite_not_on_src') : '';
+            items.push({ title: 'S' + pad2(s.season_number) + ' - ' + esc(s.name || ''), subtitle: seasonSubtitle(show, s) + mark, target: s.season_number });
+        });
+        Lampa.Select.show({
+            title: L('epwlite_pick_season') + ' · ' + esc(choice.entry.name),
+            items: items,
+            onSelect: function (a) {
+                if (a.searchPick) return titlePicker(ctx, function () { tvSource(ctx, choice.entry, ''); });
+                Lampa.Controller.toggle('content');
+                pickVoice(ctx, choice, a.target);
+            },
+            onBack: ctx.backSources
+        });
+    }
+
+    function pickVoice(ctx, choice, target) {
+        var p = ctx.plugin, e2 = withLink(choice.entry, choice.link);
+        var season = target > 0 ? target : (choice.seasons.length ? Math.max.apply(null, choice.seasons) : latestOf(ctx.meta));
+        ctx.cancelled = false;
+        loading(true, function () { ctx.cancelled = true; });
+        srcProbe(p, e2, ctx.sp, season, '').then(function (pr) {
+            loading(false);
+            if (ctx.cancelled) return;
+            var found = seasonsSupported(p) ? choice.seasons.indexOf(season) >= 0 : pr.maxEpisode > 0;
+            var voices = pr.voices.filter(function (v) { return trim(v.name); });
+            var items = [{
+                title: L('epwlite_voice_first'),
+                subtitle: found && voices.length ? L('epwlite_voice_first_sub_new') : L('epwlite_voice_first_sub'),
+                wait: true
+            }];
+            if (voices.length) {
+                items.push({ title: found ? L('epwlite_voices_in_season') + ' S' + pad2(season) + ':' : L('epwlite_season_absent'), separator: true });
+                voices.forEach(function (v) { items.push({ title: '🎙 ' + esc(trim(v.name)), voice: trim(v.name) }); });
+            }
+            Lampa.Select.show({
+                title: esc(choice.entry.name) + ' · ' + (target > 0 ? 'S' + pad2(target) : L('epwlite_season_auto')),
+                items: items,
+                onSelect: function (a) {
+                    Lampa.Controller.toggle('content');
+                    subscribeTv(ctx, { voice: a.wait ? '' : a.voice, wait: !!a.wait, entry: choice.entry, link: choice.link }, target);
+                },
+                onBack: function () { pickSourceSeason(ctx, choice); }
             });
         })['catch'](function () {
             loading(false);
@@ -1690,17 +2103,11 @@
     }
 
     function pickSeason(ctx, choice) {
-        var show = ctx.meta, t = today();
+        var show = ctx.meta;
         if (!show.seasons.length) return subscribeTv(ctx, choice, 0);
         var items = [{ title: L('epwlite_season_auto'), subtitle: L('epwlite_season_auto_sub'), target: 0 }];
         show.seasons.forEach(function (s) {
-            var st = !s.air_date ? '' : s.air_date > t ? 'epwlite_season_upcoming'
-                : (s.season_number === show.latest_aired_season && show.current_season_aired < show.current_season_total ? 'epwlite_season_airing' : 'epwlite_season_aired');
-            items.push({
-                title: 'S' + pad2(s.season_number) + ' - ' + esc(s.name || ''),
-                subtitle: s.episode_count + ' ' + L('epwlite_season_eps') + (st ? ' · ' + L(st) : '') + (s.air_date ? ' · ' + s.air_date : ''),
-                target: s.season_number
-            });
+            items.push({ title: 'S' + pad2(s.season_number) + ' - ' + esc(s.name || ''), subtitle: seasonSubtitle(show, s), target: s.season_number });
         });
         Lampa.Select.show({
             title: L('epwlite_pick_season'),
@@ -1729,6 +2136,7 @@
             bname: '',
             link: '',
             voice: '',
+            search_title: ctx.searchTitle || '',
             created: Date.now(),
             last_check: Date.now(),
             next_check: Date.now() + CFG.interval,
@@ -1748,12 +2156,14 @@
     }
 
     function subscribeTv(ctx, choice, target) {
-        var show = ctx.meta, latest = latestOf(show), voice = trim(choice.voice);
-        var p = voice ? ctx.plugin : null;
-        var e2 = voice && choice.entry ? withLink(choice.entry, choice.link) : null;
-        if (!voice) ctx.plugin = null;
+        var show = ctx.meta, latest = latestOf(show), voice = trim(choice.voice), wait = !!choice.wait && !voice;
+        var useSrc = (voice || wait) && !!choice.entry;
+        var p = useSrc ? ctx.plugin : null;
+        var e2 = useSrc ? withLink(choice.entry, choice.link) : null;
+        if (!useSrc) ctx.plugin = null;
         var sub = baseSub(ctx, 'tv');
         sub.voice = voice;
+        sub.voice_wait = wait ? 1 : 0;
         sub.target_season = target || 0;
         sub.structure = 'tmdb';
         if (e2) {
@@ -1774,14 +2184,15 @@
             sub.last_episode = es.aired.reduce(function (m, e) { return Math.max(m, e.episode); }, 0);
             sub.last_voice_episode = 0;
             sub.show_status = show.status;
-            sub.next_air_date = show.next_air_date;
+            sub.next_air_date = nextDateOf(Date.now(), show, es, sub);
             if (!e2) return;
             return srcProbe(p, e2, ctx.sp, es.effectiveSeason, voice).then(function (pr) {
                 if (pr.error) throw new Error('probe');
-                sub.last_voice_episode = pr.maxEpisode;
+                if (wait) sub.seen = pr.maxEpisode > 0 ? pr.voices.map(function (v) { return trim(v.name); }).filter(Boolean) : [];
+                else sub.last_voice_episode = pr.maxEpisode;
             });
         }).then(function () {
-            finishSub(ctx, sub, voice ? L('epwlite_subscribed_v') + voice : L('epwlite_subscribed'));
+            finishSub(ctx, sub, wait ? L('epwlite_subscribed_wait') : voice ? L('epwlite_subscribed_v') + voice : L('epwlite_subscribed'));
         })['catch'](function () {
             loading(false);
             noty(L('epwlite_err_network'));
@@ -1804,7 +2215,10 @@
     }
 
     function subscribeMovie(ctx, entry, link) {
-        var p = ctx.plugin, sub = baseSub(ctx, 'movie');
+        var p = ctx.plugin, sub = baseSub(ctx, 'movie'), now = Date.now(), meta = ctx.meta;
+        if (ctx.displayTitle) sub.title = ctx.displayTitle;
+        sub.next_air_date = meta.digital_release && meta.digital_release > dateStr(now) ? meta.digital_release : '';
+        sub.next_check = now + (movieOnline(meta, now) ? Math.max(2 * HOUR, CFG.interval) : DAY);
         if (entry) {
             var e2 = withLink(entry, link);
             sub.balanser = e2.balanser;
@@ -1882,23 +2296,32 @@
         comp.cardRender = function (obj, element, card) {
             var sub = element.epwlite;
             if (!sub) return;
-            var isMovie = sub.media === 'movie', position, line, hint = '', shown = 0, seasonNum = 0;
+            var isMovie = sub.media === 'movie', position, hint = '', shown = 0, seasonNum = 0;
+            var dateCell = '', balCell = '', voiceCell = '', t = today();
             if (isMovie) {
+                var seenCount = (sub.seen || []).filter(function (k) { return trim(('' + k).split('\t')[1]); }).length;
                 position = '🎬 ' + ((sub.seen && sub.seen.length) ? '✅' : '⏳');
-                line = '🌐 ' + esc(sub.bname || L('epwlite_any_source_word'));
+                balCell = '🌐 ' + esc(sub.bname || L('epwlite_card_any'));
+                if (seenCount) voiceCell = '🎙 ' + seenCount;
+                if (!(sub.seen && sub.seen.length) && sub.next_air_date && sub.next_air_date >= t)
+                    dateCell = '⏳ ' + L('epwlite_card_online') + ' ' + shortDate(sub.next_air_date);
             } else {
-                var hasVoice = !!trim(sub.voice);
+                var hasVoice = !!trim(sub.voice), waiting = !hasVoice && !!sub.voice_wait;
                 seasonNum = sub.target_season > 0 ? sub.target_season : (sub.last_season || 1);
                 shown = hasVoice ? (sub.last_voice_episode || 0) : (sub.season_aired || 0);
                 var total = sub.season_total || 0;
-                position = 'S' + seasonNum + ' E' + shown + (total > 0 ? '/' + total : '');
+                var notStarted = !sub.season_aired && !sub.last_episode && !sub.last_voice_episode;
+                var tag = sub.structure === 'absolute' ? 'ABS' : '';
+                position = notStarted ? 'S' + seasonNum + ' ⏳' : 'S' + seasonNum + ' E' + shown + (total > 0 ? '/' + total : '');
                 if (hasVoice && total > 0 && (sub.season_aired || 0) > shown)
-                    hint = '<span class="epwl-tmdb">TMDB ' + sub.season_aired + '/' + total + '</span>';
-                line = hasVoice
-                    ? '🎙 ' + esc(trim(sub.voice)) + (sub.structure === 'absolute' ? ' · ABS' : '') + (sub.bname ? '<br>🌐 ' + esc(sub.bname) : '')
-                    : '🔔 TMDB';
+                    hint = '<span class="epwl-tmdb">' + (tag || 'TMDB') + ' ' + sub.season_aired + '/' + total + '</span>';
+                else if (tag) hint = '<span class="epwl-tmdb">' + tag + '</span>';
+                if ((hasVoice || waiting) && sub.bname) balCell = '🌐 ' + esc(sub.bname);
+                voiceCell = hasVoice ? '🎙 ' + esc(trim(sub.voice)) : waiting ? '🎙 ' + L('epwlite_voice_first_short') : '🔔 TMDB';
+                if (notStarted) dateCell = '⏳ ' + (sub.next_air_date ? shortDate(sub.next_air_date) : L('epwlite_season_tba'));
+                else if (sub.next_air_date && sub.next_air_date >= t) dateCell = L('epwlite_card_next') + ' ' + shortDate(sub.next_air_date);
             }
-            if (sub.fail > 0) line += '<br><span class="epwl-warn">⚠️ ' + esc(L('epwlite_fail_badge')) + ' (' + sub.fail + ')</span>';
+            var warnRow = sub.fail > 0 ? '⚠️ ' + esc(L('epwlite_fail_badge')) + ' (' + sub.fail + ')' : '';
 
             var posClass = 'card__subscribe-position epwl-pos';
             if (!isMovie && shown > 0 && element.original_name && !element.__epwlFallback) {
@@ -1912,9 +2335,19 @@
                 var $view = card.render().find('.card__view').first();
                 if ($view.length) $view.after(
                     '<div class="card__subscribe epwl-card">' +
-                        '<div class="card__subscribe-status on"></div>' +
-                        '<div class="' + posClass + '">' + position + hint + '</div>' +
-                        '<div class="card__subscribe-voice">' + line + '</div>' +
+                        '<div class="epwl-row epwl-row1">' +
+                            '<div class="epwl-posw">' +
+                                '<span class="card__subscribe-status on epwl-dot2"></span>' +
+                                '<span class="' + posClass + '">' + position + '</span>' + hint +
+                            '</div>' +
+                            (dateCell ? '<div class="epwl-r epwl-date">' + dateCell + '</div>' : '') +
+                        '</div>' +
+                        ((balCell || voiceCell) ?
+                            '<div class="epwl-row epwl-row2">' +
+                                '<div class="epwl-l">' + balCell + '</div>' +
+                                '<div class="epwl-r">' + voiceCell + '</div>' +
+                            '</div>' : '') +
+                        (warnRow ? '<div class="epwl-warnrow">' + warnRow + '</div>' : '') +
                     '</div>');
             } catch (e) {}
 
@@ -2035,6 +2468,19 @@
         var css =
             '.button--epwlite.epwl-on .epwl-dot{fill:currentColor}' +
             '.epwl-card{font-size:0.85em}' +
+            '.card__subscribe.epwl-card{display:block}' +
+            '.epwl-card .epwl-row{display:flex;justify-content:space-between;min-width:0}' +
+            '.epwl-card .epwl-row1{flex-wrap:wrap;align-items:baseline}' +
+            '.epwl-card .epwl-row2{flex-wrap:nowrap;align-items:center;margin-top:0.2em;opacity:0.9}' +
+            '.epwl-card .epwl-posw{flex:0 0 auto;max-width:100%}' +
+            '.epwl-card .epwl-dot2{display:inline-block;vertical-align:middle;position:relative;top:-0.08em}' +
+            '.epwl-card .epwl-posw .epwl-tmdb{padding-left:1.667em}' +
+            '.epwl-card .epwl-l{flex:0 1 auto;max-width:50%;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
+            '.epwl-card .epwl-r{min-width:0;padding-left:0.6em;box-sizing:border-box;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
+            '.epwl-card .epwl-row1 .epwl-r{flex:1 0 auto;max-width:100%}' +
+            '.epwl-card .epwl-row2 .epwl-r{flex:1 1 0}' +
+            '.epwl-card .epwl-date{font-size:0.85em;opacity:0.8}' +
+            '.epwl-card .epwl-warnrow{margin-top:0.25em;text-align:center;color:#ffb74d;font-size:0.85em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
             '.epwl-pos.epwl-new{color:#82d873}' +
             '.epwl-pos.epwl-seen{color:#fff}' +
             '.epwl-tmdb{display:block;font-size:0.72em;opacity:0.55;margin-top:0.15em;line-height:1.1;letter-spacing:0.02em}' +
